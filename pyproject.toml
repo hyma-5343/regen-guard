@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regen-guard"
+version = "0.1.0"
+description = "Preflight generated updates and preserve hand-maintained Markdown and assets"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "hyma-5343"}]
+dependencies = []
+
+[project.scripts]
+regen-guard = "regen_guard:main"
+
+[project.urls]
+Repository = "https://github.com/hyma-5343/regen-guard"
+Issues = "https://github.com/hyma-5343/regen-guard/issues"
+
+[tool.setuptools]
+py-modules = ["regen_guard"]

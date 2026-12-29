@@ -1,0 +1,20 @@
+# Private baselines, backups, and local synthetic demo output
+.regen-guard/
+demo-work/
+
+# Python build and editor artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.idea/
+.vscode/
+.DS_Store
+
+# Local environment and credentials
+.env
+.env.*
+*.pem
+*.key
